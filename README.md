@@ -5,3 +5,5 @@ resume e deixa de uma forma mais clara
 Ao longo da vida, passamos por fases que trazem desafios e aprendizados naturais do nosso desenvolvimento. Desde a infância até a vida adulta, cada etapa contribui para quem nos tornamos.
 O autoconhecimento é essencial nesse processo. Quando reflito sobre meus pensamentos e comportamentos, identifico o que precisa mudar e deixamos para trás hábitos que já não fazem sentido. Crescer exige consciência.
 A inteligência emocional também se constrói nas relações reais.
+
+<img src="mudancas-ciclos-perfis.jpg" alt="Girl in a jacket" width="500" height="600">
